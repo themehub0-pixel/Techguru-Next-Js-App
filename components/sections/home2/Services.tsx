@@ -2,12 +2,10 @@
 import Link from "next/link";
 import Image from "next/image";
 import AnimatedTitle from "@/components/elements/AnimatedTitle";
-import WowInit from "@/components/elements/WowInit";
 
 export default function Services() {
   return (
     <>
-        <WowInit />
         <section className="servces-one" id="services">
             <div className="servces-one__shape-2"></div>
             <div className="servces-one__shape-3 float-bob-y">

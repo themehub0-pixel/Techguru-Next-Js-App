@@ -1,11 +1,9 @@
 import Link from "next/link";
 import Image from "next/image";
-import WowInit from "@/components/elements/WowInit";
 
 export default function Feature() {
   return (
     <>
-        <WowInit />
         <section className="feature-one">
             <div className="feature-one__shape-1"></div>
             <div className="feature-one__shape-2 float-bob-y">

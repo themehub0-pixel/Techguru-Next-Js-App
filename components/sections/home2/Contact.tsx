@@ -2,14 +2,12 @@
 
 import Link from "next/link";
 import AnimatedTitle from "@/components/elements/AnimatedTitle";
-import WowInit from "@/components/elements/WowInit";
 import ContactForm from "@/components/elements/ContactForm";
 
 export default function Contact() {
 
   return (
     <>
-        <WowInit />
         <section className="contact-one" id="contact">
             <div className="contact-one__bg-shape"
                 style={{ backgroundImage: "url(/assets/images/shapes/contact-one-bg-shape.png)" }}></div>

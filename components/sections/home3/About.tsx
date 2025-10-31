@@ -1,13 +1,11 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import WowInit from "@/components/elements/WowInit";
 import AnimatedTitle from "@/components/elements/AnimatedTitle";
 
 export default function About() {
   return (
     <>
-        <WowInit />
         <section className="about-three" id="about">
             <div className="container">
                 <div className="row">

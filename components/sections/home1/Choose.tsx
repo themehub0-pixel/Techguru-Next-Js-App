@@ -1,4 +1,4 @@
-import WowInit from "@/components/elements/WowInit";
+
 import Link from "next/link";
 import Image from "next/image";
 import AnimatedTitle from "@/components/elements/AnimatedTitle";
@@ -6,7 +6,6 @@ import AnimatedTitle from "@/components/elements/AnimatedTitle";
 export default function Choose() {
   return (
     <>
-        <WowInit />
         <section className="why-choose-one">
             <div className="why-choose-one__shape-3 float-bob-y">
                 <Image src="/assets/images/shapes/why-choose-one-shape-3.png" alt="Shape" width={1022} height={751} priority />

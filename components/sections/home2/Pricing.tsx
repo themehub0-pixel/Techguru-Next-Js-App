@@ -2,12 +2,10 @@
 import Link from "next/link";
 import Image from "next/image";
 import AnimatedTitle from "@/components/elements/AnimatedTitle";
-import WowInit from "@/components/elements/WowInit";
 
 export default function Pricing() {
   return (
     <>
-        <WowInit />
         <section className="pricing-one">
             <div className="container">
                 <div className="section-title text-center sec-title-animation animation-style1">
