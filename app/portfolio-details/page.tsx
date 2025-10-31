@@ -87,14 +87,14 @@ export default function Portfolio_Details() {
                                     <div className="portfolio-details__count"></div>
                                     <div className="portfolio-details__portfolio-content">
                                         <h4 className="portfolio-details__title-1">Project Overviews</h4>
-                                        <p className="portfolio-details__text-1">In today's fast-evolving digital landscape,
+                                        <p className="portfolio-details__text-1">In today&apos;s fast-evolving digital landscape,
                                             businesses need innovative and scalable IT solutions to stay ahead. Our project
                                             delivers cutting-edge technology tailored for various industries, ensuring
                                             seamless
                                             operations, enhanced security, and optimal performance. From cloud computing and
                                             AI-driven automation to cybersecurity and enterprise software, we provide
                                             future-proof solutions that empower businesses to thrive in a competitive world.
-                                            Whether you're in healthcare, finance, retail, or manufacturing, our IT
+                                            Whether you&apos;re in healthcare, finance, retail, or manufacturing, our IT
                                             expertise
                                             helps you drive efficiency, innovation, and growth.</p>
                                         <div className="portfolio-details__img-1">

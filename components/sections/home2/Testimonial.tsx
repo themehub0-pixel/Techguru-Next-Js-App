@@ -97,7 +97,7 @@ export default function Testimonial() {
                                                 <p className="testimonial-one__text">“From the initial consultation to the final
                                                     product, every step was handled with professionalism and care. The final
                                                     result exceeded our expectations and has significantly improved our
-                                                    operations"</p>
+                                                    operations&quot;</p>
                                                 <div className="testimonial-one__bottom">
                                                     <div className="testimonial-one__quote-and-client-info">
                                                         <div className="testimonial-one__quote">
@@ -163,7 +163,7 @@ export default function Testimonial() {
                                                 <p className="testimonial-one__text">“From the initial consultation to the final
                                                     product, every step was handled with professionalism and care. The final
                                                     result exceeded our expectations and has significantly improved our
-                                                    operations"</p>
+                                                    operations&quot;</p>
                                                 <div className="testimonial-one__bottom">
                                                     <div className="testimonial-one__quote-and-client-info">
                                                         <div className="testimonial-one__quote">
@@ -229,7 +229,7 @@ export default function Testimonial() {
                                                 <p className="testimonial-one__text">“From the initial consultation to the final
                                                     product, every step was handled with professionalism and care. The final
                                                     result exceeded our expectations and has significantly improved our
-                                                    operations"</p>
+                                                    operations&quot;</p>
                                                 <div className="testimonial-one__bottom">
                                                     <div className="testimonial-one__quote-and-client-info">
                                                         <div className="testimonial-one__quote">

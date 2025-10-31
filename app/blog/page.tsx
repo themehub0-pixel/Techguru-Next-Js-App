@@ -19,7 +19,7 @@ export default function BlogPage() {
                             <div className="section-title__tagline-shape-2"></div>
                         </div>
                         <AnimatedTitle>
-                        <h2 className="section-title__title title-animation">How We've <span>Empowered
+                        <h2 className="section-title__title title-animation">How We&apos;ve <span>Empowered
                                 Businesses</span><br /><span> with Innovative</span> Tech Solutions</h2>
                         </AnimatedTitle>
                     </div>

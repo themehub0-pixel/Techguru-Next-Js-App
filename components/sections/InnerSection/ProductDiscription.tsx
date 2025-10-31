@@ -82,8 +82,8 @@ export default function ProductDiscription() {
                                         <p className="product-details__additional-information-text-1">Lorem ipsum dolor sit
                                             amet, cibo mundi ea duo, vim exerci phaedrum. There are many variations of
                                             passages of Lorem Ipsum available, but the majority have alteration in some
-                                            injected or words which don't look even slightly believable. If you are
-                                            going to use a passage of Lorem Ipsum, you need to be sure there isn't
+                                            injected or words which don&apos;t look even slightly believable. If you are
+                                            going to use a passage of Lorem Ipsum, you need to be sure there isn&apos;t
                                             anything embarrang hidden in the middle of text.</p>
                                         <p className="product-details__additional-information-text-2">Quas molestias
                                             excepturi sint occaecati cupiditate non provident, similique sunt in
@@ -133,9 +133,9 @@ export default function ProductDiscription() {
                                                             <p>Lorem ipsum dolor sit amet, cibo mundi ea duo, vim exerci
                                                                 phaedrum. There are many variations of passages of Lorem
                                                                 Ipsum available, but the majority have alteration in
-                                                                some injected or words which don't look even slightly
+                                                                some injected or words which don&apos;t look even slightly
                                                                 believable. If you are going to use a passage of Lorem
-                                                                Ipsum, you need to be sure there isn't anything
+                                                                Ipsum, you need to be sure there isn&apos;t anything
                                                                 embarrang hidden in the middle of text.</p>
                                                         </div>
                                                     </div>

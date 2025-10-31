@@ -37,7 +37,7 @@ export default function Contact() {
                                 </h2>
                                 </AnimatedTitle>
                             </div>
-                            <p className="contact-one__text">We're here to listen! Whether you have questions,<br /> feedback,
+                            <p className="contact-one__text">We&apos;re here to listen! Whether you have questions,<br /> feedback,
                                 or
                                 just want to say hello, feel free to reach out. </p>
                             <ul className="contact-one__list list-unstyled">

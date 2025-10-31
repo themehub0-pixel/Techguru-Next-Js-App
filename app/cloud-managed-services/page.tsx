@@ -54,7 +54,7 @@ export default function CloudManagedServices() {
                                             <div className="services-details__need-help-bdr"></div>
                                             <h3 className="services-details__need-help-title">Need Help?</h3>
                                             <p className="services-details__need-help-number"><Link href="tel:1200345789034">+12
-                                                    (00) 345 789034</Link></p>
+                                                    00 345 789034</Link></p>
                                         </div>
                                     </div>
                                 </div>
@@ -208,7 +208,7 @@ export default function CloudManagedServices() {
                                 </div>
                                 <h4 className="services-details__title-4">Get Started</h4>
                                 <p className="services-details__text-5">Bring your vision to life with our tailored solutions,
-                                    creative strategies, and professional support. Whether you're launching a new brand,
+                                    creative strategies, and professional support. Whether you&apos;re launching a new brand,
                                     enhancing your online presence, or driving growth, we provide the tools, expertise, and
                                     guidance you need to achieve success. Let&apos;s turn your ideas into reality today!
                                 </p>

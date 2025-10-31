@@ -3,8 +3,7 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-// @ts-ignore
-import { SplitText } from "gsap/SplitText"; // If you have GSAP Club membership
+import { SplitText } from "gsap/SplitText";
 
 
 type AnimatedTitleProps = {

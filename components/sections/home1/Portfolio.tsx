@@ -120,7 +120,7 @@ export default function Portfolio() {
                                                                 href="/portfolio-detailsl">Innovative Solutions,<br />
                                                                 Powerful
                                                                 Results</Link></h3>
-                                                        <p className="portfolio-two__text">Explore How We've Empowered
+                                                        <p className="portfolio-two__text">Explore How We&apos;ve Empowered
                                                             Businesses with Innovative Tech Solutions</p>
                                                     </div>
                                                 </div>
@@ -144,7 +144,7 @@ export default function Portfolio() {
                                                         <h3 className="portfolio-two__title-2"><Link
                                                                 href="/portfolio-detailsl">Transforming Ideas Into
                                                                 Digital Excellence</Link></h3>
-                                                        <p className="portfolio-two__text">Explore How We've Empowered
+                                                        <p className="portfolio-two__text">Explore How We&apos;ve Empowered
                                                             Businesses with Innovative Tech Solutions</p>
                                                     </div>
                                                 </div>
@@ -168,7 +168,7 @@ export default function Portfolio() {
                                                         <h3 className="portfolio-two__title-2"><Link
                                                                 href="/portfolio-detailsl">Driving Success Through
                                                                 Technology</Link></h3>
-                                                        <p className="portfolio-two__text">Explore How We've Empowered
+                                                        <p className="portfolio-two__text">Explore How We&apos;ve Empowered
                                                             Businesses with Innovative Tech Solutions</p>
                                                     </div>
                                                 </div>
@@ -192,7 +192,7 @@ export default function Portfolio() {
                                                         <h3 className="portfolio-two__title-2"><Link
                                                                 href="/portfolio-detailsl">Empowering Businesses with
                                                                 Cutting-Edge IT</Link></h3>
-                                                        <p className="portfolio-two__text">Explore How We've Empowered
+                                                        <p className="portfolio-two__text">Explore How We&apos;ve Empowered
                                                             Businesses with Innovative Tech Solutions</p>
                                                     </div>
                                                 </div>
@@ -225,7 +225,7 @@ export default function Portfolio() {
                                                                 href="/portfolio-detailsl">Innovative Solutions,<br />
                                                                 Powerful
                                                                 Results</Link></h3>
-                                                        <p className="portfolio-two__text">Explore How We've Empowered
+                                                        <p className="portfolio-two__text">Explore How We&apos;ve Empowered
                                                             Businesses with Innovative Tech Solutions</p>
                                                     </div>
                                                 </div>
@@ -249,7 +249,7 @@ export default function Portfolio() {
                                                         <h3 className="portfolio-two__title-2"><Link
                                                                 href="/portfolio-detailsl">Transforming Ideas Into
                                                                 Digital Excellence</Link></h3>
-                                                        <p className="portfolio-two__text">Explore How We've Empowered
+                                                        <p className="portfolio-two__text">Explore How We&apos;ve Empowered
                                                             Businesses with Innovative Tech Solutions</p>
                                                     </div>
                                                 </div>
@@ -273,7 +273,7 @@ export default function Portfolio() {
                                                         <h3 className="portfolio-two__title-2"><Link
                                                                 href="/portfolio-detailsl">Driving Success Through
                                                                 Technology</Link></h3>
-                                                        <p className="portfolio-two__text">Explore How We've Empowered
+                                                        <p className="portfolio-two__text">Explore How We&apos;ve Empowered
                                                             Businesses with Innovative Tech Solutions</p>
                                                     </div>
                                                 </div>
@@ -297,7 +297,7 @@ export default function Portfolio() {
                                                         <h3 className="portfolio-two__title-2"><Link
                                                                 href="/portfolio-detailsl">Empowering Businesses with
                                                                 Cutting-Edge IT</Link></h3>
-                                                        <p className="portfolio-two__text">Explore How We've Empowered
+                                                        <p className="portfolio-two__text">Explore How We&apos;ve Empowered
                                                             Businesses with Innovative Tech Solutions</p>
                                                     </div>
                                                 </div>
@@ -330,7 +330,7 @@ export default function Portfolio() {
                                                                 href="/portfolio-detailsl">Innovative Solutions,<br />
                                                                 Powerful
                                                                 Results</Link></h3>
-                                                        <p className="portfolio-two__text">Explore How We've Empowered
+                                                        <p className="portfolio-two__text">Explore How We&apos;ve Empowered
                                                             Businesses with Innovative Tech Solutions</p>
                                                     </div>
                                                 </div>
@@ -354,7 +354,7 @@ export default function Portfolio() {
                                                         <h3 className="portfolio-two__title-2"><Link
                                                                 href="/portfolio-detailsl">Transforming Ideas Into
                                                                 Digital Excellence</Link></h3>
-                                                        <p className="portfolio-two__text">Explore How We've Empowered
+                                                        <p className="portfolio-two__text">Explore How We&apos;ve Empowered
                                                             Businesses with Innovative Tech Solutions</p>
                                                     </div>
                                                 </div>
@@ -378,7 +378,7 @@ export default function Portfolio() {
                                                         <h3 className="portfolio-two__title-2"><Link
                                                                 href="/portfolio-detailsl">Driving Success Through
                                                                 Technology</Link></h3>
-                                                        <p className="portfolio-two__text">Explore How We've Empowered
+                                                        <p className="portfolio-two__text">Explore How We&apos;ve Empowered
                                                             Businesses with Innovative Tech Solutions</p>
                                                     </div>
                                                 </div>
@@ -402,7 +402,7 @@ export default function Portfolio() {
                                                         <h3 className="portfolio-two__title-2"><Link
                                                                 href="/portfolio-detailsl">Empowering Businesses with
                                                                 Cutting-Edge IT</Link></h3>
-                                                        <p className="portfolio-two__text">Explore How We've Empowered
+                                                        <p className="portfolio-two__text">Explore How We&apos;ve Empowered
                                                             Businesses with Innovative Tech Solutions</p>
                                                     </div>
                                                 </div>

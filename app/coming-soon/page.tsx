@@ -11,7 +11,7 @@ export default function ComingSoon() {
                 style={{ backgroundImage: "url(/assets/images/backgrounds/coming-soon-page-bg.jpg)" }}></div>
             <div className="coming-soon-page__content">
                 <div className="inner">
-                    <div className="big-title">We're Coming Soon...</div>
+                    <div className="big-title">We&apos;re Coming Soon...</div>
                     <div className="timer-box clearfix">
                         <div className="countdown-timer">
                             <div className="default-coundown">
