@@ -23,7 +23,7 @@ export default function ComingSoon() {
                     </div>
                     <div className="text">
                         <p>
-                            Website is under construction. We'll be here soon with new<br />
+                            Website is under construction. We&apos;ll be here soon with new<br />
                             awesome site, Subscribe to be notified.
                         </p>
                     </div>
