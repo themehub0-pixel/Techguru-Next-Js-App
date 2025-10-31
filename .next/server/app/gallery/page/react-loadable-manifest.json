@@ -1,0 +1,11 @@
+{
+  "[project]/components/elements/PortfolioFilter1.tsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/components/elements/PortfolioFilter1.tsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/node_modules_d09a70e7._.js",
+      "static/chunks/components_elements_PortfolioFilter1_tsx_a4cc6466._.js",
+      "static/chunks/node_modules_yet-another-react-lightbox_dist_styles_1299da80.css",
+      "static/chunks/components_elements_PortfolioFilter1_tsx_94824f23._.js"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 55, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/user/Desktop/react/techguru/app/api/contact/route.ts"],"sourcesContent":["// ✅ src/app/api/contact/route.ts\n\nimport { NextResponse } from \"next/server\";\n\nexport async function POST(request: Request) {\n  const data = await request.json();\n\n  // handle your logic here\n  console.log(\"Form data:\", data);\n\n  return NextResponse.json({ success: true, message: \"Form submitted successfully!\" });\n}\n"],"names":[],"mappings":"AAAA,iCAAiC;;;;;AAEjC;;AAEO,eAAe,KAAK,OAAgB;IACzC,MAAM,OAAO,MAAM,QAAQ,IAAI;IAE/B,yBAAyB;IACzB,QAAQ,GAAG,CAAC,cAAc;IAE1B,OAAO,gJAAY,CAAC,IAAI,CAAC;QAAE,SAAS;QAAM,SAAS;IAA+B;AACpF","debugId":null}}]
+}
